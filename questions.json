@@ -1,0 +1,182 @@
+{
+  "heading": "Noun (Abstract and Concrete)",
+  "topics": [
+    {
+      "heading": "Noun (Abstract and Concrete)",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Which word is an abstract noun?",
+    "options": [{ "text": "river" }, { "text": "happiness" }, { "text": "mountain" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "Which word is a concrete noun?",
+    "options": [{ "text": "sadness" }, { "text": "pencil" }, { "text": "courage" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "Identify the abstract noun in the sentence:<br> \"Her kindness made everyone happy.\"",
+    "options": [{ "text": "kindness" }, { "text": "everyone" }, { "text": "made" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "Identify the abstract noun in the sentence:<br> \"His bravery saved the day.\"",
+    "options": [{ "text": "bravery" }, { "text": "saved" }, { "text": "day" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": "Which word is a concrete noun?",
+    "options": [{ "text": "fear" }, { "text": "book" }, { "text": "joy" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": "Which pair correctly matches a concrete noun with an abstract noun?",
+    "options": [
+      { "text": "school / classroom" },
+      { "text": "student / desk" },
+      { "text": "teacher / knowledge" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": "Which pair correctly matches a concrete noun with an abstract noun?",
+    "options": [
+      { "text": "sun / warmth" },
+      { "text": "moon / star" },
+      { "text": "cloud / rain" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": "Which pair correctly matches a concrete noun with an abstract noun?",
+    "options": [
+      { "text": "eraser / ruler" },
+      { "text": "pen / paper" },
+      { "text": "pencil / creativity" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": "Which pair correctly matches a concrete noun with an abstract noun?",
+    "options": [
+      { "text": "door / window" },
+      { "text": "house / safety" },
+      { "text": "roof / floor" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": "Which pair correctly matches a concrete noun with an abstract noun?",
+    "options": [
+      { "text": "bird / freedom" },
+      { "text": "nest / egg" },
+      { "text": "feather / wing" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": "Which word is a concrete noun?",
+    "options": [{ "text": "happiness" }, { "text": "bicycle" }, { "text": "bravery" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": "Which word is a concrete noun?",
+    "options": [{ "text": "laughter" }, { "text": "apple" }, { "text": "courage" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": "Identify the concrete noun in the sentence:<br> \"The bird sang a sweet song.\"",
+    "options": [{ "text": "bird" }, { "text": "sang" }, { "text": "sweet" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "Which word is an abstract noun?",
+    "options": [{ "text": "river" }, { "text": "mountain" }, { "text": "happiness" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": "Which word is a concrete noun?",
+    "options": [{ "text": "sadness" }, { "text": "pencil" }, { "text": "courage" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": "Which word is a concrete noun?",
+    "options": [{ "text": "cloud" }, { "text": "joy" }, { "text": "honesty" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 17,
+    "question": "Which word is an abstract noun?",
+    "options": [{ "text": "chair" }, { "text": "friendship" }, { "text": "table" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": "Which word is an abstract noun?",
+    "options": [{ "text": "river" }, { "text": "mountain" }, { "text": "courage" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 19,
+    "question": "Identify the abstract noun in the sentence:<br> \"Her patience helped her solve the puzzle.\"",
+    "options": [{ "text": "patience" }, { "text": "her" }, { "text": "solve" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": "Which word is a concrete noun?",
+    "options": [{ "text": "fear" }, { "text": "bicycle" }, { "text": "happiness" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 21,
+    "question": "What does the word “perseverance” mean?",
+    "options": [
+      { "text": "Giving up quickly when things get hard" },
+      { "text": "The quality of continuing to try despite difficulties" },
+      { "text": "Feeling excited before starting something" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": "What does the word “aerospace” refer to?",
+    "options": [
+      { "text": "The study of oceans" },
+      { "text": "The science of designing aircraft and spacecraft" },
+      { "text": "The study of rocks and minerals" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 23,
+    "question": "What does the word “credence” mean?",
+    "options": [
+      { "text": "Doubt or disbelief" },
+      { "text": "A type of machine" },
+      { "text": "Belief or trust in something" }
+    ],
+    "answer": 2
+  }
+]
+
+
+    }
+  ]
+}
